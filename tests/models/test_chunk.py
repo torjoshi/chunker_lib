@@ -1,3 +1,9 @@
+"""Tests for the Chunk data model.
+
+Verifies UUID generation, char_count computation, JSON serialization,
+and proper isolation of instances.
+"""
+
 import json
 
 from chunking_lib.models.chunk import Chunk

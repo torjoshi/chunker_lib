@@ -1,3 +1,9 @@
+"""Tests for the TextLoader.
+
+Verifies that .txt files are correctly loaded and that appropriate
+errors are raised for missing or malformed files.
+"""
+
 import pytest
 
 from chunking_lib.loaders.text_loader import TextLoader

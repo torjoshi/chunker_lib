@@ -1,3 +1,9 @@
+"""Tests for the HierarchicalChunker.
+
+Verifies hierarchical chunking behavior, respects max_chunk_size,
+deals with edge cases, and produces correct tree structures.
+"""
+
 import json
 
 from chunking_lib.chunkers.hierarchical import HierarchicalChunker
