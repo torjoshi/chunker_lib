@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this project is
 
 A Python library for document chunking, analysis, and strategy recommendation.
-Phase 1 implements hierarchical chunking. See SPEC.md for the full roadmap and acceptance criteria.
+Phases 1 and 2 are complete (hierarchical chunking, stats, and histograms). Phase 3 (recommendation engine) is next. See SPEC.md for the full roadmap and acceptance criteria.
 
 ## Stack
 
@@ -353,8 +353,8 @@ for chunk in chunks:  # This is obvious from the code
 
 ## Phase status
 
-- [ ] Phase 1 — hierarchical chunking core
-- [ ] Phase 2 — histogram and analysis
+- [x] Phase 1 — hierarchical chunking core
+- [x] Phase 2 — histogram and analysis
 - [ ] Phase 3 — recommendation engine
 
 ## Open questions (resolve before Phase 2)

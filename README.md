@@ -75,8 +75,8 @@ The library is built incrementally across three phases, each building on the las
 
 | Phase | Feature | Status |
 |-------|---------|--------|
-| **1** | Hierarchical chunking core | 🚧 In Progress |
-| **2** | Statistical analysis & histograms | 📋 Planned |
+| **1** | Hierarchical chunking core | ✅ Complete |
+| **2** | Statistical analysis & histograms | ✅ Complete |
 | **3** | Recommendation engine | 📋 Planned |
 
 ### Module Structure
@@ -196,15 +196,13 @@ See `.github/workflows/ci.yml` for details.
 
 ## Project Status
 
-**Phase 1** is currently in development. Core components include:
+**Phase 2** is complete. Core components include:
 
 - ✅ Base abstractions (loaders, chunkers)
 - ✅ Chunk data model
-- ✅ Text loader
-- ✅ Hierarchical chunker (partial)
-- 🚧 PDF, Markdown, HTML loaders (in progress)
-- ⏳ Comprehensive test suite
-- ⏳ Analysis module (Phase 2)
+- ✅ Text, PDF, Markdown, and HTML loaders
+- ✅ Hierarchical chunker
+- ✅ Analysis module — per-level stats and histogram (Phase 2)
 - ⏳ Recommender engine (Phase 3)
 
 See [SPEC.md](SPEC.md) for the full roadmap and acceptance criteria.

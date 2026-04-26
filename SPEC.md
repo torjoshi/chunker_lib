@@ -122,7 +122,7 @@ HierarchicalChunker(
 
 ---
 
-## Phase 2 — Histogram and Analysis
+## Phase 2 — Histogram and Analysis ✅ Complete (2026-04-26)
 
 ### Objective
 Provide statistical insight into chunking output to evaluate quality and tune parameters.
@@ -140,9 +140,13 @@ Provide statistical insight into chunking output to evaluate quality and tune pa
 - JSON export of raw stats for downstream use
 
 ### Acceptance Criteria
-- [ ] Stats computed correctly for all levels
-- [ ] Histogram renders in terminal without errors
-- [ ] Works with output from Phase 1 chunker
+- [x] Stats computed correctly for all levels
+- [x] Histogram renders in terminal without errors
+- [x] Works with output from Phase 1 chunker
+
+### Delivered
+- `analysis/stats.py` — `compute_stats()` returns per-level `LevelStats` (count, min, max, mean, std dev, orphan count)
+- `analysis/histogram.py` — `render_terminal()` (rich table), `render_png()` (matplotlib, optional dep), `to_json()` (raw dict)
 
 ---
 
@@ -228,7 +232,5 @@ chunking-lib/
 ## Open Questions
 
 - Should chunks store token count (for LLM context budgeting) in addition to char count?
-- Should the histogram module support saving to a file path or only return data?
-- Is `pydantic` preferred over `dataclasses` for stricter validation?
-
-_Resolve these before starting Phase 2._
+- ~~Should the histogram module support saving to a file path or only return data?~~ **Resolved:** All three modes implemented — terminal, PNG file, and JSON dict.
+- Is `pydantic` preferred over `dataclasses` for stricter validation? — _Deferred to Phase 3._
